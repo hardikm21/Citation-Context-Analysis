@@ -1,0 +1,241 @@
+
+============================================================
+  TRAIN: C:\Users\Admin\OneDrive\Desktop\nlp_project\train.jsonl
+============================================================
+Total records: 8243
+
+All keys: ['source', 'citeEnd', 'sectionName', 'citeStart', 'string', 'label', 'label_confidence', 'citingPaperId', 'citedPaperId', 'isKeyCitation', 'id', 'unique_id', 'excerpt_index']
+
+--- Sample 1 ---
+  source: explicit
+  citeEnd: 175
+  sectionName: Introduction
+  citeStart: 168
+  string: However, how frataxin interacts with the Fe-S cluster biosynthesis components remains unclear as direct one-to-one interactions with each component were reported (IscS [12,22], IscU/Isu1 [6,11,16] or ISD11/Isd11 [14,15]).
+  label: background
+  label_confidence: 1.0
+  citingPaperId: 1872080baa7d30ec8fb87be9a65358cd3a7fb649
+  citedPaperId: 894be9b4ea46a5c422e81ef3c241072d4c73fdc0
+  isKeyCitation: True
+  id: 1872080baa7d30ec8fb87be9a65358cd3a7fb649>894be9b4ea46a5c422e81ef3c241072d4c73fdc0
+  unique_id: 1872080baa7d30ec8fb87be9a65358cd3a7fb649>894be9b4ea46a5c422e81ef3c241072d4c73fdc0_11
+  excerpt_index: 11
+
+--- Sample 2 ---
+  source: explicit
+  citeStart: 16
+  sectionName: Novel Quantitative Trait Loci for Seminal Root Traits in Barley
+  string: In the study by Hickey et al. (2012), spikes were sampled from the field at the point of physiological
+robinson et al.: genomic regions influencing root traits in barley 11 of 13
+maturity, dried, grain threshed by hand, and stored at −20C to preserve grain dormancy before germination testing.
+  citeEnd: 36
+  label: background
+  label_confidence: 1.0
+  citingPaperId: ce1d09a4a3a8d7fd3405b9328f65f00c952cf64b
+  citedPaperId: b6642e19efb8db5623b3cc4eef1c5822a6151107
+  isKeyCitation: True
+  id: ce1d09a4a3a8d7fd3405b9328f65f00c952cf64b>b6642e19efb8db5623b3cc4eef1c5822a6151107
+  unique_id: ce1d09a4a3a8d7fd3405b9328f65f00c952cf64b>b6642e19efb8db5623b3cc4eef1c5822a6151107_2
+  excerpt_index: 2
+
+Possible label fields (<=20 unique values in first 500): ['source', 'label', 'isKeyCitation', 'excerpt_index']
+
+  Distribution of 'source':
+    explicit: 7886 (95.7%)
+    properNoun: 142 (1.7%)
+    acronym: 131 (1.6%)
+    acronymParen: 53 (0.6%)
+    andPhrase: 19 (0.2%)
+    etAlPhrase: 10 (0.1%)
+    nan: 2 (0.0%)
+
+  Distribution of 'label':
+    background: 4840 (58.7%)
+    method: 2294 (27.8%)
+    result: 1109 (13.5%)
+
+  Distribution of 'isKeyCitation':
+    False: 4600 (55.8%)
+    True: 3643 (44.2%)
+
+  Distribution of 'excerpt_index':
+    0: 3412 (41.4%)
+    1: 1385 (16.8%)
+    2: 871 (10.6%)
+    3: 586 (7.1%)
+    4: 465 (5.6%)
+    5: 349 (4.2%)
+    6: 262 (3.2%)
+    7: 206 (2.5%)
+    8: 172 (2.1%)
+    9: 117 (1.4%)
+    10: 93 (1.1%)
+    11: 77 (0.9%)
+    12: 67 (0.8%)
+    13: 47 (0.6%)
+    15: 37 (0.4%)
+    14: 34 (0.4%)
+    16: 26 (0.3%)
+    18: 16 (0.2%)
+    17: 12 (0.1%)
+    19: 9 (0.1%)
+
+============================================================
+  TEST: C:\Users\Admin\OneDrive\Desktop\nlp_project\test.jsonl
+============================================================
+Total records: 1861
+
+All keys: ['source', 'citeEnd', 'sectionName', 'citeStart', 'string', 'label', 'citingPaperId', 'citedPaperId', 'isKeyCitation', 'id', 'unique_id', 'excerpt_index']
+
+--- Sample 1 ---
+  source: acronym
+  citeEnd: 31
+  sectionName: 
+  citeStart: 28
+  string: Chapel, as well as X10 [2], UPC [3] , CoArray Fortran [6], and Titanium [5], rely on the Partitioned Global Address Space (PGAS) memory model, which enables
+The work has been performed under the HPC-EUROPA2 project (project number: 228398) with the support of the European Commission - Capacities Are...
+  label: background
+  citingPaperId: 2c6797dab4c118cb73197f65ba39dacc99ac743d
+  citedPaperId: 95c37bc99982d33873fd141ee00857160fd717a0
+  isKeyCitation: True
+  id: 2c6797dab4c118cb73197f65ba39dacc99ac743d>95c37bc99982d33873fd141ee00857160fd717a0
+  unique_id: 2c6797dab4c118cb73197f65ba39dacc99ac743d>95c37bc99982d33873fd141ee00857160fd717a0_6
+  excerpt_index: 6
+
+--- Sample 2 ---
+  source: explicit
+  citeEnd: 166.0
+  sectionName: Discussion
+  citeStart: 156.0
+  string: In addition, the result of the present study supports previous studies, which did not find increased rates of first-born children among individual with OCD (20,31,34).
+  label: result
+  label2: supportive
+  citingPaperId: fa7145adc9f8cfb8af7a189d9040c13c84ced094
+  citedPaperId: 20e23b4f76761d246a7c3b00b80e139e2008f77d
+  isKeyCitation: False
+  id: fa7145adc9f8cfb8af7a189d9040c13c84ced094>20e23b4f76761d246a7c3b00b80e139e2008f77d
+  unique_id: fa7145adc9f8cfb8af7a189d9040c13c84ced094>20e23b4f76761d246a7c3b00b80e139e2008f77d_0
+  excerpt_index: 0
+
+Possible label fields (<=20 unique values in first 500): ['source', 'label', 'isKeyCitation', 'excerpt_index']
+
+  Distribution of 'source':
+    explicit: 1659 (89.1%)
+    properNoun: 77 (4.1%)
+    acronym: 73 (3.9%)
+    acronymParen: 28 (1.5%)
+    etAlPhrase: 12 (0.6%)
+    andPhrase: 9 (0.5%)
+    nan: 3 (0.2%)
+
+  Distribution of 'label':
+    background: 997 (53.6%)
+    method: 605 (32.5%)
+    result: 259 (13.9%)
+
+  Distribution of 'isKeyCitation':
+    False: 1337 (71.8%)
+    True: 524 (28.2%)
+
+  Distribution of 'excerpt_index':
+    0: 1109 (59.6%)
+    1: 293 (15.7%)
+    2: 146 (7.8%)
+    3: 81 (4.4%)
+    4: 68 (3.7%)
+    5: 48 (2.6%)
+    6: 27 (1.5%)
+    7: 25 (1.3%)
+    8: 18 (1.0%)
+    9: 13 (0.7%)
+    10: 7 (0.4%)
+    11: 6 (0.3%)
+    13: 5 (0.3%)
+    17: 4 (0.2%)
+    12: 4 (0.2%)
+    14: 4 (0.2%)
+    15: 2 (0.1%)
+    16: 1 (0.1%)
+
+============================================================
+  DEV: C:\Users\Admin\OneDrive\Desktop\nlp_project\dev.jsonl
+============================================================
+Total records: 916
+
+All keys: ['source', 'citeEnd', 'sectionName', 'citeStart', 'string', 'label', 'label2', 'citingPaperId', 'citedPaperId', 'isKeyCitation', 'id', 'unique_id', 'excerpt_index']
+
+--- Sample 1 ---
+  source: explicit
+  citeEnd: 68.0
+  sectionName: Discussion
+  citeStart: 64.0
+  string: These results are in contrast with the findings of Santos et al.(16), who reported a significant association between low sedentary time and healthy CVF among Portuguese
+  label: result
+  label2: supportive
+  citingPaperId: 8f1fbe460a901d994e9b81d69f77bfbe32719f4c
+  citedPaperId: 5e413c7872f5df231bf4a4f694504384560e98ca
+  isKeyCitation: False
+  id: 8f1fbe460a901d994e9b81d69f77bfbe32719f4c>5e413c7872f5df231bf4a4f694504384560e98ca
+  unique_id: 8f1fbe460a901d994e9b81d69f77bfbe32719f4c>5e413c7872f5df231bf4a4f694504384560e98ca_0
+  excerpt_index: 0
+
+--- Sample 2 ---
+  source: explicit
+  citeEnd: 241
+  sectionName: Discussion
+  citeStart: 222
+  string: …nest burrows in close proximity of one another appears to be well founded as previously shown by several studies that measured distances between kin vs. non-kin nest burrows, including in long-term data sets (King 1989b; Viblanc et al. 2010; Arnaud, Dobson & Murie 2012; Dobson et al. 2012).
+  label: background
+  label_confidence: 0.7337
+  citingPaperId: d9f3207db0c79a3b154f3875c9760cc6b056904b
+  citedPaperId: 2cc6ff899bf17666ad35893524a4d61624555ed7
+  isKeyCitation: False
+  id: d9f3207db0c79a3b154f3875c9760cc6b056904b>2cc6ff899bf17666ad35893524a4d61624555ed7
+  unique_id: d9f3207db0c79a3b154f3875c9760cc6b056904b>2cc6ff899bf17666ad35893524a4d61624555ed7_10
+  excerpt_index: 10
+
+Possible label fields (<=20 unique values in first 500): ['source', 'label', 'label2', 'isKeyCitation', 'excerpt_index']
+
+  Distribution of 'source':
+    explicit: 882 (96.3%)
+    properNoun: 18 (2.0%)
+    acronym: 8 (0.9%)
+    acronymParen: 5 (0.5%)
+    nan: 1 (0.1%)
+    etAlPhrase: 1 (0.1%)
+    andPhrase: 1 (0.1%)
+
+  Distribution of 'label':
+    background: 538 (58.7%)
+    method: 255 (27.8%)
+    result: 123 (13.4%)
+
+  Distribution of 'label2':
+    None: 824 (90.0%)
+    not_supportive: 53 (5.8%)
+    supportive: 39 (4.3%)
+
+  Distribution of 'isKeyCitation':
+    False: 552 (60.3%)
+    True: 364 (39.7%)
+
+  Distribution of 'excerpt_index':
+    0: 405 (44.2%)
+    1: 147 (16.0%)
+    2: 78 (8.5%)
+    3: 60 (6.6%)
+    4: 46 (5.0%)
+    6: 39 (4.3%)
+    5: 36 (3.9%)
+    7: 30 (3.3%)
+    10: 13 (1.4%)
+    8: 13 (1.4%)
+    9: 12 (1.3%)
+    11: 9 (1.0%)
+    15: 6 (0.7%)
+    14: 6 (0.7%)
+    13: 6 (0.7%)
+    12: 5 (0.5%)
+    17: 2 (0.2%)
+    16: 2 (0.2%)
+    18: 1 (0.1%)

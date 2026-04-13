@@ -1,0 +1,58 @@
+
+==================================================
+  TRAIN: train.jsonl
+==================================================
+Total records: 8243
+Records WITH label2 (non-null): 835
+Records WITHOUT label2: 7408
+
+label2 distribution:
+  not_supportive: 471 (56.4%)
+  supportive: 356 (42.6%)
+  cant_determine: 8 (1.0%)
+
+--- Samples with label2 ---
+Line 17: label=result, label2=supportive
+  text: Consistent with previous reports (al-Khodairy et al., 1995; Seufert et al., 1995; Tanaka et al., 1999; Biggins et al., 2...
+Line 22: label=result, label2=not_supportive
+  text: These results are consistent with field observations of plasma electrolyte concentrations and thermal behaviour of the l...
+Line 34: label=result, label2=not_supportive
+  text: More examples of contradictory results have been observed in bovines; some reports (Zakhartchenko et al., 2001; Bhuiyan ...
+
+==================================================
+  TEST: test.jsonl
+==================================================
+Total records: 1861
+Records WITH label2 (non-null): 244
+Records WITHOUT label2: 1617
+
+label2 distribution:
+  supportive: 209 (85.7%)
+  not_supportive: 35 (14.3%)
+
+--- Samples with label2 ---
+Line 1: label=result, label2=supportive
+  text: In addition, the result of the present study supports previous studies, which did not find increased rates of first-born...
+Line 6: label=result, label2=supportive
+  text: …the previous response, and as such, may be similar to the hippocampal “delay cells” described previously in both rats (...
+Line 7: label=result, label2=supportive
+  text: Therefore, we can compare our findings only with the data obtained by Koubek et al. (2004) who obtained them in a way si...
+
+==================================================
+  DEV: dev.jsonl
+==================================================
+Total records: 916
+Records WITH label2 (non-null): 92
+Records WITHOUT label2: 824
+
+label2 distribution:
+  not_supportive: 53 (57.6%)
+  supportive: 39 (42.4%)
+
+--- Samples with label2 ---
+Line 0: label=result, label2=supportive
+  text: These results are in contrast with the findings of Santos et al.(16), who reported a significant association between low...
+Line 2: label=result, label2=supportive
+  text: This is clearly in contrast to the results of earlier investigations ( Laprise & Peltier 1989a , Pierre - humbert & Wyma...
+Line 4: label=result, label2=not_supportive
+  text: This result is consistent with the conclusions of the aforementioned recent study of (34) and reinforces them from a sig...
